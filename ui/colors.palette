@@ -642,9 +642,9 @@ walletTopLabelFg: #999999; // wallet top updated label text
 walletTopIconFg: walletTopLabelFg; // wallet top refresh and menu icons
 walletTopIconRipple: #ffffff12; // wallet top menu icon ripple effect
 
-sideBarBg: #293a4c; // filters side bar background
-sideBarBgActive: #17212b; // filters side bar active background
-sideBarBgRipple: #1e2b38; // filters side bar ripple effect
+sideBarBg: #1f2c39; // ToolGram filters side bar background (dirty dark blue-gray)
+sideBarBgActive: #16202b; // ToolGram filters side bar active background
+sideBarBgRipple: #253544; // ToolGram filters side bar ripple effect
 sideBarTextFg: #8897a6; // filters side bar text
 sideBarTextFgActive: #64b9fa; // filters side bar active item text
 sideBarIconFg: #8393a3; // filters side bar icon
