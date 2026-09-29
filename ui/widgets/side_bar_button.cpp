@@ -6,6 +6,7 @@
 //
 #include "ui/widgets/side_bar_button.h"
 
+#include "ui/widgets/side_bar_bg.h"
 #include "ui/effects/ripple_animation.h"
 #include "ui/painter.h"
 #include "styles/style_widgets.h"
@@ -175,7 +176,12 @@ void SideBarButton::paintEvent(QPaintEvent *e) {
 	const auto clip = e->rect();
 
 	const auto &bg = _active ? _st.textBgActive : _st.textBg;
-	p.fillRect(clip, bg);
+	const auto overrideBg = ToolGramSideBarBg();
+	if (overrideBg.isValid() && !_active) {
+		p.fillRect(clip, overrideBg);
+	} else {
+		p.fillRect(clip, bg);
+	}
 
 	RippleButton::paintRipple(p, 0, 0);
 
